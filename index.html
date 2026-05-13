@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIMERENCE</title>
+
+<style>
+
+body{
+margin:0;
+background:#09090f;
+color:white;
+font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top left,#7b4dff55,transparent 35%),
+radial-gradient(circle at bottom right,#ff4fd855,transparent 35%),
+linear-gradient(180deg,#09090f,#11111b);
+}
+
+.card{
+position:relative;
+width:85%;
+max-width:420px;
+padding:32px;
+border-radius:28px;
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.08);
+}
+
+h1{
+font-size:42px;
+letter-spacing:4px;
+margin-bottom:14px;
+}
+
+p{
+line-height:1.9;
+opacity:.8;
+}
+
+button{
+margin-top:24px;
+width:100%;
+padding:16px;
+border:none;
+border-radius:18px;
+background:linear-gradient(90deg,#7b4dff,#ff4fd8);
+color:white;
+font-size:16px;
+}
+
+.result{
+margin-top:24px;
+padding:18px;
+border-radius:18px;
+background:#ffffff10;
+display:none;
+line-height:1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+
+<h1>LIMERENCE</h1>
+
+<p>
+我们只读取你在爱里的部分。<br><br>
+
+你的依恋、沉默、占有欲，
+都会留下人格痕迹。
+</p>
+
+<button onclick="showResult()">
+开始人格读取
+</button>
+
+<div class="result" id="result">
+
+<b>Ghost Type｜幽灵型</b><br><br>
+
+你习惯在关系失控前先一步离开。<br>
+
+你不是不爱，而是太害怕失去。
+
+</div>
+
+</div>
+
+<script>
+
+function showResult(){
+document.getElementById("result").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
